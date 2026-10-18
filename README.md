@@ -25,3 +25,5 @@ flowchart TD
 ```
 
 Each repository keeps implementation and documentation together. Router measurements distinguish historical reports from fresh checks, and experimental configurations are labeled explicitly. Private network identities, credentials, calendar entries, and uploaded files are excluded.
+
+For dated completed work and the current public engineering plan, see the [homelab work plan](WORK_PLAN.md).
