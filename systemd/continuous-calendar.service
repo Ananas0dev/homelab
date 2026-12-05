@@ -1,0 +1,16 @@
+[Unit]
+Description=Continuous Calendar API Server
+After=network.target
+
+[Service]
+Type=simple
+User=root
+WorkingDirectory=/var/www/continuous-calendar/server
+ExecStart=/usr/bin/node /var/www/continuous-calendar/server/server.js
+Restart=always
+RestartSec=5
+Environment=PORT=3000
+Environment=NODE_ENV=production
+
+[Install]
+WantedBy=multi-user.target
